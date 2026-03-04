@@ -1,0 +1,51 @@
+body {
+    margin:0;
+    font-family: Arial;
+    display:flex;
+}
+
+.sidebar {
+    width:200px;
+    background:#1e293b;
+    color:white;
+    height:100vh;
+    padding:20px;
+}
+
+.sidebar a {
+    display:block;
+    color:white;
+    margin:15px 0;
+    text-decoration:none;
+}
+
+.content {
+    flex:1;
+    padding:20px;
+    background:#f1f5f9;
+}
+
+.cards {
+    display:flex;
+    gap:20px;
+}
+
+.card {
+    background:white;
+    padding:20px;
+    flex:1;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+table {
+    width:100%;
+    margin-top:20px;
+    background:white;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding:10px;
+    border:1px solid #ccc;
+}
